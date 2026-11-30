@@ -42,6 +42,10 @@ const forwardedSets = {};
 // NEW bots are added BELOW so the admin dashboard lists them under the old ones.
 //
 // bot1  Femboys → Haul          (BOT1_TOKEN / SOURCE1_ID / DEST1_ID)
+//       NOTE: its token was @foxyalexbot, which is now the direct-upload bot in
+//       bunny-telegram-bot.js. BOT1_TOKEN is commented out in .env so only one
+//       process polls that bot — two pollers split the updates and uploads
+//       disappear. Give bot1 a bot of its own if this pipeline is wanted back.
 // bot2  HaulTransparent → Haul2 (BOT2_TOKEN / SOURCE2_ID / DEST2_ID)
 // bot3  foxyalexxbot            → Femboys/Trans/Trending (route chips)
 // bot4  linkbot (XLinkfetch)    → Wetlooks
